@@ -79,5 +79,5 @@ python3 tools/build_packs.py /path/to/aster
 
 ## 相关链接
 
-- Aster 模型清单（仍在维护的单独仓库）：[rlyy46/aster-model-catalog](https://github.com/rlyy46/aster-model-catalog)
-- 已本仓库替代/清理的旧仓库：不再一一列出；模型清单仓库保留，因为 Aster 的在线模型清单仍直接读取它。
+- Aster 模型清单（仍在维护的单独仓库）：[rlyy46/aster-model-catalog](https://github.com/rlyy46/aster-model-catalog) —— Aster 的在线模型清单仍直接读取它，因此保留，不随旧仓库一起删除。
+- 已清理的旧仓库：`mc-idea-forge`、`firefly-`、`zhalema`、`apkeditor`（已删除）；目前账号只保留本仓库与 `aster-model-catalog`。
