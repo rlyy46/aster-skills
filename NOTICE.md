@@ -1,6 +1,6 @@
 # 开源说明与引用说明
 
-本文件说明 `rlyy46/aster-skills` 的许可范围、第三方内容来源、Aster 做了哪些适配改动，以及相关但**未复制**进本仓库的项目。最后更新：2026-12-26，对应 Aster 1.25.0（versionCode 82）的内容快照。
+本文件说明 `rlyy46/aster-skills` 的许可范围、第三方内容来源、Aster 做了哪些适配改动，以及相关但**未复制**进本仓库的项目。最后更新：2026-12-27，内容包对应 Aster 1.25.0（versionCode 82）的快照；新增 Aster 1.26.0 的 OFM 第三方渠道接入与原仓库 fork 说明。
 
 ## 1. 开源说明
 
@@ -80,19 +80,20 @@
 
 | 项目 | 链接 | 许可证概况 | 本仓库是否包含其内容 |
 |---|---|---|---|
-| OFM（`dsh-our-free-model`） | <https://github.com/Ebony-Vinyl/dsh-our-free-model> | 自有代码 MIT；内含第三方组件 GPL-3.0、AGPL-3.0-only、Apache-2.0 等 | **否** |
+| OFM（`dsh-our-free-model`） | 上游 <https://github.com/Ebony-Vinyl/dsh-our-free-model>；原样 fork <https://github.com/rlyy46/dsh-our-free-model> | 自有代码 MIT；内含第三方组件 GPL-3.0、AGPL-3.0-only、Apache-2.0 等（fork 保留全部上游许可文件） | **否**（本仓库不复制；仅链接并在 Aster 1.26.0 作为第三方网关预设接入） |
 | EAC design world | <https://github.com/Ebony-Vinyl/EAC-design-world> | 仓库自身 AGPL-3.0-or-later；内嵌 OpenDesign 等混合许可素材，含个别不可再分发参考 | **否** |
 | OpenDesign（EAC 内嵌的源内容库） | <https://github.com/nexu-io/open-design> | 上游包 Apache-2.0，条目各自标注 MIT / Apache-2.0 / CC-BY-4.0 等 | **否** |
 
-如果你希望把 OFM 或 EAC 的部分技能/模板也适配进来，需要单独确认范围并逐项核对许可证；当前版本不包含它们。
+Aster 1.26.0 没有复制 OFM 的代码，只新增第三方「其他模型渠道」预设 `Our Free Model（OFM）`：用户在应用内必须手动填写声明「其他模型渠道与本产品无关，仅作为拓展，不承担风险责任」并看到「此插件来自第三方项目 Our Free Model（OFM）」和原仓库入口后，才能配置自己运行的 OFM 网关。`rlyy46/dsh-our-free-model` 是对原仓库的原样 fork，保留上游提交历史、LICENSE 与第三方声明，未改动代码，也不把任何 OFM 文件搬进本仓库。如果你希望把 OFM 或 EAC 的部分技能/模板适配进来，需要单独确认范围并逐项核对许可证；当前版本不包含它们。
 
 ## 4. 引用与再分发的正确做法
 
 - 引用某个包时，请同时给出：上游仓库链接、作者、许可证、以及本仓库链接（如果你使用的是 Aster 适配版）。
 - 再分发 `packs/` 内文件时，保留原 `LICENSE.md` 或 `LICENSES/` 对应全文；如改动了 Nagi 技能，按 MIT 要求在文件中注明已修改。
 - 不要移除 `catalogs/` 中 `repo`、`url` 字段上游链接，也不要把第三方内容宣称为自己原创。
-- 不建议把 OFM/EAC 的文件直接复制到本仓库或 Aster 仓库；如有需要，先阅读其 `LICENSE`、`THIRD_PARTY_NOTICES.md`、`PROVENANCE.json` 等文件，并逐项记录来源与许可。
+- 不建议把 OFM/EAC 的文件直接复制到本仓库或 Aster 源码；OFM 通过原样 fork `rlyy46/dsh-our-free-model` 单独保存，Aster 只做独立实现的兼容网关预设与声明确认。如需引入其他内容，先阅读其 `LICENSE`、`THIRD_PARTY_NOTICES.md`、`PROVENANCE.json` 等文件，并逐项记录来源与许可。
 
 ## 5. 版本记录
 
 - **2026-12-26**：建立仓库，收录 Aster 1.25.0 的 3 个内置内容包（161 篇）与 70 个技能目录；补充开源说明、引用说明与 OFM/EAC 相关项目说明。
+- **2026-12-27**：补充 Aster 1.26.0 的 OFM 第三方「其他模型渠道」接入说明（不复制代码、必须手动填写免责声明）与 `rlyy46/dsh-our-free-model` 原样 fork 记录。
