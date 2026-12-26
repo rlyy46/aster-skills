@@ -1,0 +1,31 @@
+name: Import content
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/import-content.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and unpack content bundle
+        run: |
+          set -euo pipefail
+          curl -fL --retry 5 --retry-delay 3 -o /tmp/content.zip "https://aka.doubaocdn.com/s/X0rUXW0C8N"
+          echo "7e21a22c74db6050f0b83266d9e014a8fb2b62c1dc0e33531cf7ccec095588c6  /tmp/content.zip" | sha256sum -c -
+          unzip -q -o /tmp/content.zip -d .
+      - name: Commit imported content and remove this workflow
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/workflows/import-content.yml
+          git add -A
+          git commit -m "Import Aster skills and knowledge packs (Aster 1.25.0)"
+          git push
