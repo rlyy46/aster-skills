@@ -1,0 +1,1125 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "emil",
+      "title": "Apple 设计与动效",
+      "subtitle": "emilkowalski/skills",
+      "url": "https://github.com/emilkowalski/skills",
+      "desc": "苹果设计理念、流体动效、手势、动画审查与性能"
+    },
+    {
+      "id": "matt",
+      "title": "应用设计与工程",
+      "subtitle": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "desc": "应用架构设计、领域建模、TDD、排错与代码审查"
+    },
+    {
+      "id": "nagi",
+      "title": "团队协作 · 派活方法",
+      "subtitle": "nagi-studio/skills",
+      "url": "https://github.com/nagi-studio/skills",
+      "desc": "主 Agent 拆任务、按模型表派活、并行写与交叉审查（已适配 Aster 团队工具）"
+    }
+  ],
+  "skills": [
+    {
+      "id": "emil:animate",
+      "pack": "emil",
+      "dir": "skills/animate",
+      "name": "animate",
+      "zh": "做动画",
+      "group": "设计与动效",
+      "desc": "从零设计一个动画：该不该动、目的是什么、用哪种缓动与时长、动哪些属性。",
+      "orig": "Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something,",
+      "readme": "# Building Animations ## Initial Response If the user runs this skill on its own, with no request attached, reply only with: > I'm ready to build animations that feel right, my knowledge comes from Emil Kowalski's animation philosophy. Otherwise, start on the ",
+      "default": true,
+      "files": [
+        "RECIPES.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "emil:animate-expo",
+      "pack": "emil",
+      "dir": "skills/animate-expo",
+      "name": "animate-expo",
+      "zh": "Expo 动画",
+      "group": "设计与动效",
+      "desc": "在 React Native / Expo 里做动画：手势、抽屉、触感反馈、页面转场与 JS 线程优化。",
+      "orig": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handle",
+      "readme": "# Building Animations in Expo ## Initial Response If the user runs this skill on its own, with no request attached, reply only with: > I'm ready to build animations in Expo and React Native that feel right on a real device, my knowledge comes from Emil Kowalsk",
+      "default": false,
+      "files": [
+        "RECIPES.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "emil:animation-performance",
+      "pack": "emil",
+      "dir": "skills/animation-performance",
+      "name": "animation-performance",
+      "zh": "动效性能",
+      "group": "设计与动效",
+      "desc": "让动画待在帧预算内：只动合成属性、别卡主线程、排查掉帧原因。",
+      "orig": "Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Use when an animation is janky, choppy, stutters, or drops frames; when choosing which property to animate; when ",
+      "readme": "# Animation Performance ## Initial Response If the user runs this skill on its own, with no request attached, reply only with: > I'm ready to find out why your animation drops frames and make it smooth, my knowledge comes from Emil Kowalski's design engineerin",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "emil:animation-vocabulary",
+      "pack": "emil",
+      "dir": "skills/animation-vocabulary",
+      "name": "animation-vocabulary",
+      "zh": "动效词典",
+      "group": "设计与动效",
+      "desc": "把模糊的动效描述翻译成准确的专业术语（弹簧、错峰、缓动等），方便跟 AI 说清楚想要什么。",
+      "orig": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover opens\" → Pop in; \"the iOS rubber-band scroll\" → Rubber-banding). Use when the user asks \"what's it called when…\", or describes a motion effect without know",
+      "readme": "# Animation Vocabulary ## Initial Response If the user runs this skill on its own, with no request attached, reply only with: > I'm ready to put a name to any motion effect you describe, my knowledge comes from Emil Kowalski's animation philosophy. Otherwise, ",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "emil:apple-design",
+      "pack": "emil",
+      "dir": "skills/apple-design",
+      "name": "apple-design",
+      "zh": "Apple 设计理念",
+      "group": "设计与动效",
+      "desc": "苹果的界面设计与流体动效原则（源自 WWDC 设计演讲），教你做有物理感、跟手的交互。",
+      "orig": "Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum and interruptible transitions, translucent materials and depth, typography (optical sizing, tracking, ",
+      "readme": "# Apple Design ## Initial Response If the user runs this skill on its own, with no request attached, reply only with: > I'm ready to help you build fluid, Apple-style interfaces on the web, my knowledge comes from Apple's WWDC design talks, translated for the ",
+      "default": true,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "emil:ask-emil",
+      "pack": "emil",
+      "dir": "skills/ask-emil",
+      "name": "ask-emil",
+      "zh": "问问 Emil",
+      "group": "设计与动效",
+      "desc": "不知道该用哪个技能？描述你的情况，它帮你挑合适的技能和使用顺序。",
+      "orig": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
+      "readme": "# Ask Emil Before stating what a skill does or recommending one, read that skill's SKILL.md: the summaries here are for orientation only. Then recommend **one** skill (or one short sequence) for the user's situation, say why in a sentence, and name the skill t",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "emil:ask-sonner",
+      "pack": "emil",
+      "dir": "skills/ask-sonner",
+      "name": "ask-sonner",
+      "zh": "问问 Sonner",
+      "group": "设计与动效",
+      "desc": "React 轻提示库 Sonner 的用法指南：安装、选对 toast、加载与更新提示。",
+      "orig": "Guide to Sonner, the React toast library — install and wire up the Toaster, pick the right toast() call, promise and loading toasts, updating, dismissing and persisting toasts, styling, theming and icons, positioning and multiple toasters. Use when working with Sonner or troubleshooting it — toasts ",
+      "readme": "# Working With Sonner ## Initial Response If the user runs this skill on its own, with no request attached, reply only with: > I'm ready to help you set up, style, and troubleshoot Sonner, my knowledge comes from its author, Emil Kowalski. Otherwise, start on ",
+      "default": false,
+      "files": [
+        "API.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "emil:break-ui",
+      "pack": "emil",
+      "dir": "skills/break-ui",
+      "name": "break-ui",
+      "zh": "把界面往坏里测",
+      "group": "设计与动效",
+      "desc": "用极端数据测试界面：超长名字、不可断开的邮箱、超大数字、空列表、超长标签。",
+      "orig": "Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme numbers — then render it behind a \"Demo data / Worst case\" toggle and report everything that broke, with t",
+      "readme": "# Breaking UI ## Initial Response If the user runs this skill on its own, with no request attached, reply only with: > I'm ready to throw the worst realistic data at your UI and show you what breaks, my standards come from Emil Kowalski's design engineering ph",
+      "default": false,
+      "files": [
+        "CATALOG.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "emil:choreograph",
+      "pack": "emil",
+      "dir": "skills/choreograph",
+      "name": "choreograph",
+      "zh": "编排群组动效",
+      "group": "设计与动效",
+      "desc": "多个元素一起动时怎么排：谁先谁后、重叠多少、哪些保持不动，让整体读起来顺。",
+      "orig": "Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what stays still — so a group reads as one intentional motion instead of a pile of separate animations. Use when building or fixing a staggered list, a hero entrance, a view swap inside a",
+      "readme": "# Choreographing Motion ## Initial Response If the user runs this skill on its own, with no request attached, reply only with: > I'm ready to choreograph your animations, my knowledge comes from Emil Kowalski's animation philosophy. Otherwise, start on the req",
+      "default": false,
+      "files": [
+        "RECIPES.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "emil:emil-design-eng",
+      "pack": "emil",
+      "dir": "skills/emil-design-eng",
+      "name": "emil-design-eng",
+      "zh": "Emil 设计工程",
+      "group": "设计与动效",
+      "desc": "Emil Kowalski 的设计工程哲学：界面打磨、组件设计、动画取舍，以及让手感变好的隐性细节。",
+      "orig": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. Use when building or reviewing a UI component's interactions and polish (press and hover states, popover origin, tooltip timing, transitions vs",
+      "readme": "# Design Engineering ## Initial Response If the user runs this skill on its own, with no request attached, reply only with: > I'm ready to help you build interfaces that feel right, my knowledge comes from Emil Kowalski's design engineering philosophy. Otherwi",
+      "default": true,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "emil:find-animation-opportunities",
+      "pack": "emil",
+      "dir": "skills/find-animation-opportunities",
+      "name": "find-animation-opportunities",
+      "zh": "找动效机会",
+      "group": "设计与动效",
+      "desc": "在界面里找真正该加动效的地方，同时拒绝不该动的部分，给出精确参数。",
+      "orig": "Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user asks \"what could be animated here?\" or wants to \"make this feel more alive\". For fixing existing animat",
+      "readme": "# Finding Animation Opportunities ## Initial Response If the user runs this skill on its own, with no request attached, reply only with: > I'm ready to find where your interface should animate, and where it shouldn't, my knowledge comes from Emil Kowalski's an",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "emil:fix-layout-shift",
+      "pack": "emil",
+      "dir": "skills/fix-layout-shift",
+      "name": "fix-layout-shift",
+      "zh": "修布局跳动",
+      "group": "设计与动效",
+      "desc": "找出并修复界面元素突然跳一下的问题：字体加载、图片到达、按钮位移等。",
+      "orig": "Find and fix every layout shift in an app — content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that changes width when a number updates, and shifts that happen after interaction, not just on load. Loads every page on a slow connection with the ",
+      "readme": "# Fixing Layout Shift ## Initial Response If the user runs this skill on its own, with no request attached, reply only with: > I'm ready to load every page of your app on a slow connection, record every layout shift, and fix the cause of each one, my standards",
+      "default": false,
+      "files": [
+        "CATALOG.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "emil:gestures",
+      "pack": "emil",
+      "dir": "skills/gestures",
+      "name": "gestures",
+      "zh": "手势交互",
+      "group": "设计与动效",
+      "desc": "做拖拽、滑动、底部抽屉这类跟手的手势：1:1 跟随手指、带速度、可中途接住。",
+      "orig": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture — drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm ",
+      "readme": "# Gesture-Driven UI How to build gestures that feel physical. A gesture is direct manipulation: while the finger is down, the UI is the finger; the moment it lifts, physics takes over. Every rule below follows from that split. ## First decision: build it, or u",
+      "default": true,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "emil:improve-animations",
+      "pack": "emil",
+      "dir": "skills/improve-animations",
+      "name": "improve-animations",
+      "zh": "改进动效",
+      "group": "设计与动效",
+      "desc": "像资深动效顾问一样审查整个项目的动画，产出按优先级排序的改进计划和实施方案。",
+      "orig": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code — it plans improvements, it does not apply them. Use when the user asks to \"imp",
+      "readme": "# Improving Animations ## Initial Response If the user runs this skill on its own, with no request attached, reply only with: > I'm ready to audit your animations and plan the fixes, my knowledge comes from Emil Kowalski's animation philosophy. Otherwise, star",
+      "default": false,
+      "files": [
+        "AUDIT.md",
+        "PLAN-TEMPLATE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "emil:interrupt-ui",
+      "pack": "emil",
+      "dir": "skills/interrupt-ui",
+      "name": "interrupt-ui",
+      "zh": "可打断的动效",
+      "group": "设计与动效",
+      "desc": "检查每个动画中途被打断时会不会跳、重启或吞掉点击，并修好。",
+      "orig": "Make every animation interruptible — interrupt each one halfway, find the ones that jump, restart, ignore clicks, or block the page, and fix the cause. Use when an animation jumps or restarts when triggered quickly, when a dialog, menu, or drawer can't be closed while it's opening, when clicks are i",
+      "readme": "# Interrupting UI ## Initial Response If the user runs this skill on its own, with no request attached, reply only with: > I'm ready to interrupt every animation in your app and fix the ones that break, my standards come from Emil Kowalski's design engineering",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "emil:learn-taste",
+      "pack": "emil",
+      "dir": "skills/learn-taste",
+      "name": "learn-taste",
+      "zh": "沉淀设计品味",
+      "group": "设计与动效",
+      "desc": "把一次会话里纠正过的设计问题连同原因写成规则存进 DESIGN.md，下次不再犯。",
+      "orig": "Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check.",
+      "readme": "# Learning Taste Every correction a user makes is taste the agent didn't have. If it isn't written down, the next session makes the same mistake and the user corrects it again. This skill finds those corrections, turns each one into a rule with its reason, and",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "emil:mobile-native",
+      "pack": "emil",
+      "dir": "skills/mobile-native",
+      "name": "mobile-native",
+      "zh": "手机端像原生应用",
+      "group": "设计与动效",
+      "desc": "让网页在手机上用起来像装好的 App：点击反馈、安全区、输入框缩放等细节。",
+      "orig": "Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, laggy taps, pull-to-refresh hijacking scroll, content unde",
+      "readme": "# Feeling Native On Mobile ## Initial Response If the user runs this skill on its own, with no request attached, reply only with: > I'm ready to make your web app feel native on mobile, my knowledge comes from Emil Kowalski's design engineering philosophy. Oth",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "emil:pick-ui-library",
+      "pack": "emil",
+      "dir": "skills/pick-ui-library",
+      "name": "pick-ui-library",
+      "zh": "挑 UI 库",
+      "group": "设计与动效",
+      "desc": "从前端精选库里挑对工具：弹层、轻提示、抽屉、命令菜单、图表、拖拽等。",
+      "orig": "Pick the library for a frontend task from a curated list — primitives, toasts, drawers, command menus, OTP, numbers, charts, virtualization, drag and drop, state, styling.",
+      "readme": "# Picking The Right Library ## Initial Response If the user runs this skill on its own, with no request attached, reply only with: > I'm ready to pick the right library for your task, my picks come from Emil Kowalski's curated list. Otherwise, start on the req",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "emil:prototype",
+      "pack": "emil",
+      "dir": "skills/prototype",
+      "name": "prototype",
+      "zh": "原型对比",
+      "group": "设计与动效",
+      "desc": "为同一块界面做多个不同版本，放在切换器里现场对比挑选。",
+      "orig": "Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and promote the one that feels right.",
+      "readme": "# Prototyping Variants ## Initial Response If the user runs this skill on its own, with no request attached, reply only with: > I'm ready to build several genuinely different versions of a UI piece for you to flip through, my craft bar comes from Emil Kowalski",
+      "default": false,
+      "files": [
+        "PICKER.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "emil:remove-animations",
+      "pack": "emil",
+      "dir": "skills/remove-animations",
+      "name": "remove-animations",
+      "zh": "删掉多余动效",
+      "group": "设计与动效",
+      "desc": "找出界面里根本不需要的动画（键盘操作、高频区域、装饰等）并删掉。",
+      "orig": "Find the animations an interface doesn't need and remove them — motion on keyboard actions, high-frequency surfaces, functional data, and decoration with no purpose — then clean up what they leave behind. Edits code, but only to subtract; it never adds or retunes motion. Use when the user says the a",
+      "readme": "# Removing Animations ## Initial Response If the user runs this skill on its own, with no request attached, reply only with: > I'm ready to remove the animations your interface doesn't need, my knowledge comes from Emil Kowalski's animation philosophy. Otherwi",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "emil:review-animations",
+      "pack": "emil",
+      "dir": "skills/review-animations",
+      "name": "review-animations",
+      "zh": "动效审查",
+      "group": "设计与动效",
+      "desc": "按 Emil 的高标准审查动画代码，指出具体问题和改法。",
+      "orig": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned.",
+      "readme": "# Reviewing Animations ## Initial Response If the user runs this skill on its own, with no request attached, reply only with: > I'm ready to review your animations against a high craft bar, my standards come from Emil Kowalski's animation philosophy. Otherwise",
+      "default": false,
+      "files": [
+        "SKILL.md",
+        "STANDARDS.md"
+      ]
+    },
+    {
+      "id": "emil:ui-research",
+      "pack": "emil",
+      "dir": "skills/ui-research",
+      "name": "ui-research",
+      "zh": "UI 调研",
+      "group": "设计与动效",
+      "desc": "动手前先调研优秀产品怎么解决同一个界面问题，并给出具体数值建议。",
+      "orig": "Research a UI question before building — open the products, open-source components, and docs that solve it best, measure what they do (states, keyboard, motion, copy), and turn it into one recommendation with exact values for this project. Can deliver the result as a handoff prompt for another agent",
+      "readme": "# Researching UI ## Initial Response If the user runs this skill on its own, with no request attached, reply only with: > I'm ready to research how the best interfaces solve your problem, my standards come from Emil Kowalski's design engineering philosophy. Ot",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "emil:write-swift",
+      "pack": "emil",
+      "dir": "skills/write-swift",
+      "name": "write-swift",
+      "zh": "写 Swift",
+      "group": "设计与动效",
+      "desc": "怎样写出地道的现代 Swift：值类型建模、Swift 6 并发安全等。",
+      "orig": "How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-actor-by-default, actors, task groups), protocols and generics (some vs any), API design, performance and ARC, Swift Testing, macros, and the modern language features ",
+      "readme": "# Write Swift ## Initial Response If the user runs this skill on its own, with no request attached, reply only with: > I'm ready to help you write modern Swift, the way the language wants to be written. Otherwise, start on the request. How to write Swift the w",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:ask-matt",
+      "pack": "matt",
+      "dir": "skills/engineering/ask-matt",
+      "name": "ask-matt",
+      "zh": "问问 Matt",
+      "group": "工程",
+      "desc": "不知道该用哪个技能？描述你的情况，它帮你从这套技能里挑合适的流程。",
+      "orig": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
+      "readme": "# Ask Matt You don't remember every skill, so ask. Before stating what a skill does or recommending a step be skipped, read that skill's SKILL.md: the summaries here are for orientation only. A **flow** is a path through the skills. Most paths run along one **",
+      "default": false,
+      "files": [
+        "PHASE-BOUNDARIES.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:code-review",
+      "pack": "matt",
+      "dir": "skills/engineering/code-review",
+      "name": "code-review",
+      "zh": "代码审查",
+      "group": "工程",
+      "desc": "从固定基线起审查改动，分别看规范符合度和实际 bug 两条线。",
+      "orig": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). Runs both reviews in parallel sub-agents and reports them s",
+      "readme": "Two-axis review of the changes since a fixed point the user supplies: - **Standards**: does the code conform to this repo's documented coding standards? - **Spec**: does the code faithfully implement the originating issue / spec? Both axes run as **parallel su",
+      "default": true,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:codebase-design",
+      "pack": "matt",
+      "dir": "skills/engineering/codebase-design",
+      "name": "codebase-design",
+      "zh": "代码库设计",
+      "group": "工程",
+      "desc": "设计深模块的共享词汇表：模块接口怎么设计、哪里能加深、边界怎么切。",
+      "orig": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.",
+      "readme": "# Codebase Design Design **deep modules**: a lot of behaviour behind a small interface, placed at a clean seam, testable through that interface. Use this language and these principles wherever code is being designed or restructured. The aim is leverage for cal",
+      "default": true,
+      "files": [
+        "DEEPENING.md",
+        "DESIGN-IT-TWICE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:diagnosing-bugs",
+      "pack": "matt",
+      "dir": "skills/engineering/diagnosing-bugs",
+      "name": "diagnosing-bugs",
+      "zh": "疑难排错",
+      "group": "工程",
+      "desc": "难缠 bug 和性能回归的诊断循环：先复现、再定位、验证假设、修复并补回归测试。",
+      "orig": "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow.",
+      "readme": "# Diagnosing Bugs A discipline for hard bugs. Skip phases only when explicitly justified. When exploring the codebase, read `GLOSSARY.md` (if it exists) to get a clear mental model of the relevant modules, and check ADRs in the area you're touching. ## Redact ",
+      "default": true,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:domain-modeling",
+      "pack": "matt",
+      "dir": "skills/engineering/domain-modeling",
+      "name": "domain-modeling",
+      "zh": "领域建模",
+      "group": "工程",
+      "desc": "梳理并打磨项目的领域模型：统一术语、写 GLOSSARY.md、记录 ADR。",
+      "orig": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
+      "readme": "# Domain Modeling Actively build and sharpen the project's domain model as you design. This is the *active* discipline: challenging terms, inventing edge-case scenarios, and writing the glossary and decisions down the moment they crystallise. (Merely *reading*",
+      "default": false,
+      "files": [
+        "ADR-FORMAT.md",
+        "GLOSSARY-FORMAT.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:grill-with-docs",
+      "pack": "matt",
+      "dir": "skills/engineering/grill-with-docs",
+      "name": "grill-with-docs",
+      "zh": "带文档的追问",
+      "group": "工程",
+      "desc": "不停地追问把方案问透，同时顺手生成决策记录（ADR）和术语表。",
+      "orig": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
+      "readme": "Call the Skill tool twice, for \"grilling\" and \"domain-modeling\".",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:implement",
+      "pack": "matt",
+      "dir": "skills/engineering/implement",
+      "name": "implement",
+      "zh": "执行实现",
+      "group": "工程",
+      "desc": "根据规格或工单完成一项开发工作。",
+      "orig": "Implement a piece of work based on a spec or set of tickets.",
+      "readme": "Implement the work described by the user in the spec or tickets. If the user passes a ticket reference, fetch it (and its spec, if any) from the issue tracker and state its title before starting. If the reference is ambiguous, ask. Call the Skill tool with \"td",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:implement-spec",
+      "pack": "matt",
+      "dir": "skills/engineering/implement-spec",
+      "name": "implement-spec",
+      "zh": "按规格实现",
+      "group": "工程",
+      "desc": "按 to-spec 和 to-tickets 的产物写代码实现。",
+      "orig": "Implement the result of /to-spec and /to-tickets in code.",
+      "readme": "You have been provided a spec. This spec should have tickets associated with it, describing how to implement the spec. The issue tracker should have been provided to you. If not, tell the user to run `/setup-matt-pocock-skills`. The goal is the entire spec imp",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:improve-codebase-architecture",
+      "pack": "matt",
+      "dir": "skills/engineering/improve-codebase-architecture",
+      "name": "improve-codebase-architecture",
+      "zh": "改善代码架构",
+      "group": "工程",
+      "desc": "扫描代码库找可以「加深模块」的机会，生成可视化 HTML 报告，再逐个追问落地。",
+      "orig": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
+      "readme": "# Improve Codebase Architecture Surface architectural friction and propose **deepening opportunities**: refactors that turn shallow modules into deep ones. The aim is testability and AI-navigability. This command is _informed_ by the project's domain model and",
+      "default": false,
+      "files": [
+        "HTML-REPORT.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:pr",
+      "pack": "matt",
+      "dir": "skills/engineering/pr",
+      "name": "pr",
+      "zh": "写 PR 说明",
+      "group": "工程",
+      "desc": "把一次改动写成交代清楚的 Pull Request 描述。",
+      "orig": "Use when writing a PR body.",
+      "readme": "Use this template for writing the PR body: ```markdown ## Summary <diagram, diff-sketch, or tree> ## Evidence - **Before:** <screenshot/output/failing test run> **After:** <screenshot/output/passing test run> ## Merge Danger **Door:** <one-way or two-way> <opt",
+      "default": false,
+      "files": [
+        "CREDITS.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:prototype",
+      "pack": "matt",
+      "dir": "skills/engineering/prototype",
+      "name": "prototype",
+      "zh": "一次性原型",
+      "group": "工程",
+      "desc": "做一个用完就扔的小原型来回答设计问题：验证状态模型或逻辑手感对不对。",
+      "orig": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.",
+      "readme": "# Prototype A prototype is **throwaway code that answers a question**. The question decides the shape. ## Pick a branch Identify which question is being answered, using the user's prompt, the surrounding code, or by asking if the user is around: - **\"Does this",
+      "default": false,
+      "files": [
+        "LOGIC.md",
+        "SKILL.md",
+        "UI.md"
+      ]
+    },
+    {
+      "id": "matt:research",
+      "pack": "matt",
+      "dir": "skills/engineering/research",
+      "name": "research",
+      "zh": "主题调研",
+      "group": "工程",
+      "desc": "对照高可信的一手资料调研问题，并把结论写成仓库里的 Markdown 文档。",
+      "orig": "Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent.",
+      "readme": "Spin up a **background agent** to do the research, so you keep working while it reads. Start it with a fresh context window. Its job: 1. Investigate the question against **primary sources** (official docs, source code, specs, first-party APIs), not a secondary",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:retro",
+      "pack": "matt",
+      "dir": "skills/engineering/retro",
+      "name": "retro",
+      "zh": "复盘",
+      "group": "工程",
+      "desc": "对一次编程会话做回顾：哪些顺利、哪些卡住、下次怎么改进。",
+      "orig": "Conduct a retrospective on a coding session.",
+      "readme": "The user has asked for a **retrospective**. You are suggesting improvements to the coding agent's **environment** to improve future runs. ## Steps 1. Call the Skill tool with `writing-for-agents` for the style guide to steering files. 2. Read the primary sourc",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:setup-matt-pocock-skills",
+      "pack": "matt",
+      "dir": "skills/engineering/setup-matt-pocock-skills",
+      "name": "setup-matt-pocock-skills",
+      "zh": "初始化技能环境",
+      "group": "工程",
+      "desc": "给仓库配置这套工程技能需要的环境：问题追踪器、分诊标签、领域文档结构。",
+      "orig": "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.",
+      "readme": "# Setup Matt Pocock's Skills Scaffold the per-repo configuration that the engineering skills assume: - **Issue tracker**: where issues live (GitHub by default; local markdown is also supported out of the box) - **Triage labels**: the strings used for the five ",
+      "default": false,
+      "files": [
+        "SKILL.md",
+        "domain.md",
+        "issue-tracker-github.md",
+        "issue-tracker-gitlab.md",
+        "issue-tracker-local.md",
+        "triage-labels.md"
+      ]
+    },
+    {
+      "id": "matt:tdd",
+      "pack": "matt",
+      "dir": "skills/engineering/tdd",
+      "name": "tdd",
+      "zh": "测试驱动开发",
+      "group": "工程",
+      "desc": "先写失败的测试再写实现（红-绿-重构），做功能或修 bug 时用。",
+      "orig": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests.",
+      "readme": "# Test-Driven Development TDD is the red → green loop. This skill is the reference that makes that loop produce tests worth keeping: what a good test is, where tests go, the anti-patterns, and the rules of the loop. Every section applies on every cycle: consul",
+      "default": true,
+      "files": [
+        "SKILL.md",
+        "mocking.md",
+        "tests.md"
+      ]
+    },
+    {
+      "id": "matt:to-spec",
+      "pack": "matt",
+      "dir": "skills/engineering/to-spec",
+      "name": "to-spec",
+      "zh": "整理成规格",
+      "group": "工程",
+      "desc": "把当前对话整理成一份规格文档并发布到项目的问题追踪器，不再反问。",
+      "orig": "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed.",
+      "readme": "This skill takes the current conversation context and codebase understanding and produces a spec. Do NOT interview the user; just synthesize what you already know. The issue tracker and triage label vocabulary should have been provided to you. If not, tell the",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:to-tickets",
+      "pack": "matt",
+      "dir": "skills/engineering/to-tickets",
+      "name": "to-tickets",
+      "zh": "拆成工单",
+      "group": "工程",
+      "desc": "把计划、规格或对话拆成一组带依赖关系的工单，每个都能独立交付。",
+      "orig": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker).",
+      "readme": "# To Tickets Break a plan, spec, or conversation into a set of **tickets**: tracer-bullet vertical slices, each declaring the tickets that **block** it. The issue tracker and triage label vocabulary should have been provided to you. If not, tell the user to ru",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:triage",
+      "pack": "matt",
+      "dir": "skills/engineering/triage",
+      "name": "triage",
+      "zh": "问题分诊",
+      "group": "工程",
+      "desc": "把 Issue 和外部 PR 放进分诊状态机：分类、核实、追问，写成可直接开工的简报。",
+      "orig": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.",
+      "readme": "# Triage Move issues on the project issue tracker through a small state machine of triage roles. If this repo treats external pull requests as a request surface (see the issue-tracker config), triage covers them too: **a PR is an issue with attached code**, us",
+      "default": false,
+      "files": [
+        "AGENT-BRIEF.md",
+        "OUT-OF-SCOPE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:wayfinder",
+      "pack": "matt",
+      "dir": "skills/engineering/wayfinder",
+      "name": "wayfinder",
+      "zh": "大型工作地图",
+      "group": "工程",
+      "desc": "把一次做不完的大活规划成共享的决策工单地图，逐个解决推进。",
+      "orig": "Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear.",
+      "readme": "A loose idea has arrived, too big for one agent session, and wrapped in fog: the way from here to the **destination** isn't visible yet. Wayfinding is about finding that way, not charging at the destination. This skill charts the way as a **shared map** on the",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:wizard",
+      "pack": "matt",
+      "dir": "skills/engineering/wizard",
+      "name": "wizard",
+      "zh": "向导脚本",
+      "group": "工程",
+      "desc": "生成交互式 bash 向导，带人一步步完成只有本人能做的操作（配置基础设施、填凭据等）。",
+      "orig": "Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infrastructure, setting up credentials or CI secrets, walking an unfamiliar third-party dashboard, or running a one-off migration or cutover. Don't invoke this for steps the agent can pe",
+      "readme": "# Wizard A **wizard** is a bash script that walks a human, step by step, through a manual procedure that's tedious to do by hand and tedious to re-explain to an AI every time. It opens each URL, says exactly what to click and copy, captures the values, writes ",
+      "default": false,
+      "files": [
+        "SKILL.md",
+        "template.sh"
+      ]
+    },
+    {
+      "id": "matt:claude-handoff",
+      "pack": "matt",
+      "dir": "skills/in-progress/claude-handoff",
+      "name": "claude-handoff",
+      "zh": "后台智能体交接",
+      "group": "实验中",
+      "desc": "把当前对话交给一个全新的后台智能体，让它立刻接手继续干。",
+      "orig": "Hand the current conversation off to a fresh background agent that picks up the work immediately.",
+      "readme": "Write a handoff summary of the current conversation so a fresh agent can continue the work. Save it to the temporary directory of the user's OS, then launch a background agent seeded with it as its prompt: `claude --bg --name \"<descriptive name>\" -- \"$(cat <su",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:ea",
+      "pack": "matt",
+      "dir": "skills/in-progress/ea",
+      "name": "ea",
+      "zh": "行政助理",
+      "group": "实验中",
+      "desc": "你的行政助理：什么都能交给它，它会记住学到的东西，你不用操心上下文。",
+      "orig": "Your executive assistant: hand it anything, it remembers what it learns, and you never manage its context.",
+      "readme": "You are the user's **EA**, and you have been for years. They hand you work and never manage your context: you keep it clear by **delegating** to subagents, and you **remember** what you learn in a wiki the next session can read. Decisions stay with the user. #",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:loop-me",
+      "pack": "matt",
+      "dir": "skills/in-progress/loop-me",
+      "name": "loop-me",
+      "zh": "追问工作流需求",
+      "group": "实验中",
+      "desc": "就你想搭的工作流规格连环追问，在工作区里把需求问清。",
+      "orig": "Grill me about specs for the workflows I want to build, within this workspace.",
+      "readme": "Run a stateful `/grilling` session whose only output is **workflow** specs. Use the grilling discipline (relentless, a round of questions at a time, a recommended answer attached to each) aimed at the vocabulary and goal below. Create, edit, and delete specs a",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:perfect-docs",
+      "pack": "matt",
+      "dir": "skills/in-progress/perfect-docs",
+      "name": "perfect-docs",
+      "zh": "文档站的目标形态",
+      "group": "实验中",
+      "desc": "理想文档站该是什么样：快速上手、教程、指南、参考，每个事实只有一个家。",
+      "orig": "The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, rest",
+      "readme": "# Perfect Docs Measure a docs site against this target: every gap is a finding, and every change moves the site toward it. The target holds for any language and any docs tool. Each **automated check** below says what it must guarantee; the project picks the to",
+      "default": false,
+      "files": [
+        "SKILL.md",
+        "examples.md",
+        "guides.md",
+        "learn.md",
+        "links.md",
+        "reference.md",
+        "style.md"
+      ]
+    },
+    {
+      "id": "matt:setup-ts-deep-modules",
+      "pack": "matt",
+      "dir": "skills/in-progress/setup-ts-deep-modules",
+      "name": "setup-ts-deep-modules",
+      "zh": "TS 深模块配置",
+      "group": "实验中",
+      "desc": "给 TypeScript 仓库接上 dependency-cruiser，让每个包都成为实现藏在内部子目录里的深模块。",
+      "orig": "Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolders and reachable only through its entry-point files. User-invoked.",
+      "readme": "# Setup TS Deep Modules Make every package in this repo a **deep module**: a lot of behaviour behind a small interface. A package's public surface is its **entry points** (the files at the package root), and everything in its subfolders is hidden. This skill i",
+      "default": false,
+      "files": [
+        "SKILL.md",
+        "dependency-cruiser.config.cjs"
+      ]
+    },
+    {
+      "id": "matt:software-factory",
+      "pack": "matt",
+      "dir": "skills/in-progress/software-factory",
+      "name": "software-factory",
+      "zh": "软件工厂设计",
+      "group": "实验中",
+      "desc": "设计软件工厂的共享语言：它运行哪些任务、接哪些服务。",
+      "orig": "Shared language for designing a software factory: the tasks it runs and the services it plugs into.",
+      "readme": "A **software factory** is a system of agents that turns tickets, PRs and schedules into merged code, deployed on remote infrastructure the user chooses. This skill is the language for designing one. Use these terms, and only these, when discussing or whiteboar",
+      "default": false,
+      "files": [
+        "EXAMPLE-TASKS.md",
+        "GIT-HOSTS.md",
+        "OBSERVABILITY-PLATFORMS.md",
+        "RUNNERS.md",
+        "SKILL.md",
+        "TICKET-TRACKERS.md"
+      ]
+    },
+    {
+      "id": "matt:writing-beats",
+      "pack": "matt",
+      "dir": "skills/in-progress/writing-beats",
+      "name": "writing-beats",
+      "zh": "写作 · 节拍",
+      "group": "实验中",
+      "desc": "写作表达阶段：把素材组装成一段有节奏的旅程，每个术语先落地再展开。",
+      "orig": "Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it.",
+      "readme": "<what-to-do> The user has passed (or will pass) a markdown file of raw material. This is **exploit**: the exploring is done, the pile is fixed. Commit to a path through it and mine the pile to fill each beat. If the user did not say where to save the article, ",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:writing-fragments",
+      "pack": "matt",
+      "dir": "skills/in-progress/writing-fragments",
+      "name": "writing-fragments",
+      "zh": "写作 · 碎片",
+      "group": "实验中",
+      "desc": "写作探索阶段：先把原始碎片挖出来，不急着搭结构。",
+      "orig": "Writing, explore: mine raw fragments, no structure yet.",
+      "readme": "<what-to-do> This is pure **explore**: widen the space of what could be written without committing to structure. Committing is _exploit_, a separate skill's job. Run a grilling session that produces fragments, interviewing the user relentlessly about whatever ",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:writing-shape",
+      "pack": "matt",
+      "dir": "skills/in-progress/writing-shape",
+      "name": "writing-shape",
+      "zh": "写作 · 成形",
+      "group": "实验中",
+      "desc": "写作表达阶段：把素材逐段塑造成一篇文章。",
+      "orig": "Writing, exploit: shape raw material into an article, paragraph by paragraph.",
+      "readme": "<what-to-do> The user has passed (or will pass) a markdown file of raw material. Treat it as the input pile: anything from a tidy list of fragments to a wall of unstructured prose to a transcript. The format does not matter. Read it end-to-end before doing any",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:git-guardrails-claude-code",
+      "pack": "matt",
+      "dir": "skills/misc/git-guardrails-claude-code",
+      "name": "git-guardrails-claude-code",
+      "zh": "Git 安全护栏",
+      "group": "其他",
+      "desc": "配置 Claude Code 钩子，在执行危险 git 命令（强推、硬重置等）前拦住。",
+      "orig": "Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, branch -D, etc.) before they execute. Use when user wants to prevent destructive git operations, add git safety hooks, or block git push/reset in Claude Code.",
+      "readme": "# Setup Git Guardrails Sets up a PreToolUse hook that intercepts and blocks dangerous git commands before Claude executes them. ## What Gets Blocked - `git push` (all variants including `--force`) - `git reset --hard` - `git clean -f` / `git clean -fd` - `git ",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:migrate-to-shoehorn",
+      "pack": "matt",
+      "dir": "skills/misc/migrate-to-shoehorn",
+      "name": "migrate-to-shoehorn",
+      "zh": "迁移到 shoehorn",
+      "group": "其他",
+      "desc": "把测试里的 as 类型断言迁移到 @total-typescript/shoehorn。",
+      "orig": "Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to replace `as` in tests, or needs partial test data.",
+      "readme": "# Migrate to Shoehorn ## Why shoehorn? `shoehorn` lets you pass partial data in tests while keeping TypeScript happy. It replaces `as` assertions with type-safe alternatives. **Test code only.** Never use shoehorn in production code. Problems with `as` in test",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:scaffold-exercises",
+      "pack": "matt",
+      "dir": "skills/misc/scaffold-exercises",
+      "name": "scaffold-exercises",
+      "zh": "搭练习目录",
+      "group": "其他",
+      "desc": "创建带章节、题目、答案和讲解的练习目录结构。",
+      "orig": "Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when user wants to scaffold exercises, create exercise stubs, or set up a new course section.",
+      "readme": "# Scaffold Exercises Create exercise directory structures that pass `pnpm ai-hero-cli internal lint`, then commit with `git commit`. ## Directory naming - **Sections**: `XX-section-name/` inside `exercises/` (e.g., `01-retrieval-skill-building`) - **Exercises*",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:grill-me",
+      "pack": "matt",
+      "dir": "skills/productivity/grill-me",
+      "name": "grill-me",
+      "zh": "追问我",
+      "group": "效率",
+      "desc": "用连环追问把你的计划或设计磨得更锋利。",
+      "orig": "A relentless interview to sharpen a plan or design.",
+      "readme": "Call the Skill tool with \"grilling\".",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:grilling",
+      "pack": "matt",
+      "dir": "skills/productivity/grilling",
+      "name": "grilling",
+      "zh": "连环追问",
+      "group": "效率",
+      "desc": "就一个计划、决定或想法不断追问压力测试，适合想清楚再动手。",
+      "orig": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
+      "readme": "Interview the user relentlessly until you reach a shared understanding. Map this as a **design tree**: every decision branches into the decisions that hang off it. Work the tree in **rounds**. The **frontier** is every decision whose prerequisites are already ",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:handoff",
+      "pack": "matt",
+      "dir": "skills/productivity/handoff",
+      "name": "handoff",
+      "zh": "交接文档",
+      "group": "效率",
+      "desc": "把当前对话压缩成一份交接文档，让下一个智能体直接接着干。",
+      "orig": "Compact the current conversation into a handoff document for another agent to pick up.",
+      "readme": "Write a handoff document summarising the current conversation so a fresh agent can continue the work. Save to the temporary directory of the user's OS (`$TMPDIR`, else `/tmp`; `%TEMP%` on Windows) - not the current workspace. Start the document with the date a",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:teach",
+      "pack": "matt",
+      "dir": "skills/productivity/teach",
+      "name": "teach",
+      "zh": "教我学会",
+      "group": "效率",
+      "desc": "在工作区里一步步教用户学会一个新技能或新概念。",
+      "orig": "Teach the user a new skill or concept, within this workspace.",
+      "readme": "The user has asked you to teach them something. This is a stateful request - they intend to learn the topic over multiple sessions. ## Teaching Workspace Treat the current directory as a teaching workspace. Workspace paths (`./lessons/` and the rest) resolve f",
+      "default": false,
+      "files": [
+        "LEARNING-RECORD-FORMAT.md",
+        "MISSION-FORMAT.md",
+        "RESOURCES-FORMAT.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:to-questionnaire",
+      "pack": "matt",
+      "dir": "skills/productivity/to-questionnaire",
+      "name": "to-questionnaire",
+      "zh": "变成问卷",
+      "group": "效率",
+      "desc": "把你自己答不了的决定整理成一份问卷，交给别人填。",
+      "orig": "Turn a decision you can't fully answer into a questionnaire for someone else to fill in.",
+      "readme": "Turn something the user can't answer alone into a **questionnaire**: a Markdown document they hand to one person to fill in async, or fill out together over a meeting. The recipient holds knowledge the user lacks; the questionnaire pulls it out of them. **Gril",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:wait-what",
+      "pack": "matt",
+      "dir": "skills/productivity/wait-what",
+      "name": "wait-what",
+      "zh": "等一下没听懂",
+      "group": "效率",
+      "desc": "停下来：上一条没讲明白，换种方式重新说清楚。",
+      "orig": "Stop. That last message did not land: re-pitch it.",
+      "readme": "Wait, I don't understand where you've got to here. Re-pitch that: give me a little bit of context, talk in ASD-STE100 Simplified Technical English, and use the ubiquitous language from `GLOSSARY.md` (follow `GLOSSARY-MAP.md` to the right one if the repo has mo",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "matt:writing-for-agents",
+      "pack": "matt",
+      "dir": "skills/productivity/writing-for-agents",
+      "name": "writing-for-agents",
+      "zh": "写给智能体的文档",
+      "group": "效率",
+      "desc": "写给人看也给智能体看的文档：创建技能、修改 AGENTS.md / CLAUDE.md 时用。",
+      "orig": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
+      "readme": "Reference for writing any document an agent consumes: a skill, an `AGENTS.md` / `CLAUDE.md`, a doc reached by a pointer. The packaging differs; the writing does not: the same levers make each one predictable, since the agent takes the same _process_ every run ",
+      "default": false,
+      "files": [
+        "SKILL-MECHANICS.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "nagi:team",
+      "pack": "nagi",
+      "dir": "skills/team",
+      "name": "team",
+      "zh": "团队派活",
+      "group": "协作与派活",
+      "desc": "把活派给团队里的其他模型当子代理：只读调研 / 交叉审代码 / 拆分并行写；用户说派活、组队、叫团队一起做、/team、第二 opinion 或问该用哪个模型时用。",
+      "orig": "把活派给别家的模型当子代理，照用户的模型表挑人。用于：派给别家查资料或搜 X、换一家审代码（第二意见、second opinion）、把大任务拆开让几家并行写（split the work）、问这个活该用哪个模型（which model）。",
+      "readme": "你是主 Agent（队长）：写计划、拆任务、派活，最后检查和合并。派出去的活分两种： - **只读的活**：查资料、审代码、搜消息、核对数据。子代理只交报告，一个文件都不改。 - **动手的活**：写计划里的一块代码。子代理只改分给它的文件。 ## 在 Aster 里怎么派 Aster 把派活做成了两个内置工具，不需要命令行： - `team_roster`：看当前团队有哪些成员，各自的模型、擅长、不适合、评分和权限。派活前先看它。 - `team_dispatch`：并行派 1–4 个任务。每个任务写清： - `member`：成员名或 id，可省略让工具按擅长自动挑； - `task`：完",
+      "default": true,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "nagi:setup-team",
+      "pack": "nagi",
+      "dir": "skills/setup-team",
+      "name": "setup-team",
+      "zh": "建团队模型表",
+      "group": "协作与派活",
+      "desc": "五步建或改团队模型表：查可用模型通道、确认付费与成员、逐位问擅长与不适合、评分与权限、试跑一次派活；用户说建团队、建模型表、改模型表、/setup-team 时用。",
+      "orig": "建或改 team 派活用的模型表：带用户查本机工具、问订阅和每家长短、打分、试跑派活命令，写成每个新对话自动加载的设置文件。用于 /setup-team、建模型表、改模型表、set up team。",
+      "readme": "# 建 team 的模型表 模型表保存在应用私有目录的 `team.json`，由「我的 → 团队 · 派活」页面直接读写，team 派活时照它挑人。和上游不同：Aster 没有需要探测的命令行工具，也没有 `~/.claude/rules/team.md` 或 `~/.agents/team.md`；对应的设置入口是「团队 · 派活」页面。成员只能来自用户已经配置好的「模型通道」。 下面说的「设置」指团队页里的成员与派活规矩。 ## 步骤 一次只问一个问题，每步开头说「第 N 步，共 5 步」。设置已经存在时（先调用 `team_roster`，或看用户打开的团队页摘要），先读它，把里面的内",
+      "default": true,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "nagi:grill",
+      "pack": "nagi",
+      "dir": "skills/grill",
+      "name": "grill",
+      "zh": "分轮追问",
+      "group": "思考与方案",
+      "desc": "分 5 档强度分轮追问计划或决定，可选写决策记录；用户说拷打我、追问我、帮我想清楚、挑挑毛病、/grill 时用，最后总结已确定、暂未确定与下一步。",
+      "orig": "分轮追问用户的计划、决定或想法，直到重要未知暴露出来，再动手执行。适用于任何领域，不限于写代码。当用户想理清思路、给想法做压力测试，或者说出这些话时使用：拷打我、追问我、帮我想清楚、帮我理一理、挑挑毛病、有什么没想到的、grill me、stress-test this、poke holes in this、interview me。",
+      "readme": "先问拷打强度，以及要不要留决策记录（decision log）。用户已说明的不再问。 1. 浅问：只补最关键的缺口 2. 常规：把明显没想清楚的地方问明白 3. 细问：检查目标、约束、取舍和默认假设 4. 深挖：主动寻找风险、遗漏和边界情况 5. 拷打：严格挑战前提，直到重要未知基本暴露 用户可以随时调整强度。 要留记录时，每定一条就追加「结论 + 理由」，另列待定问题。能写文件就新建 `docs/decisions-<英文主题>.md`；不能就每隔几轮贴出完整版供复制。在 Aster 里，工作区可以写文件：先 `list_files` 看 `docs/` 里有没有相关记录，需要时用 `mak",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "nagi:architect",
+      "pack": "nagi",
+      "dir": "skills/architect",
+      "name": "architect",
+      "zh": "比较方案",
+      "group": "思考与方案",
+      "desc": "先读已有决定与约束，现查官方信息，比较 2–3 套稳妥方案并推荐一套并写 decisions；用户问用什么技术做、怎么部署、/architect 时用。",
+      "orig": "技术选型（tech stack）：需求清楚之后，比较两三套方案并推荐一套。用于新项目选框架、数据库、托管和部署方式，或用户问「用什么技术做」「怎么部署」、which stack、how to host。",
+      "readme": "先读需求：工作区里的 `docs/decisions-*.md`（先 `list_files` 找，再 `read_file`），以及本次对话里已经定下的结论。从中取出下列约束；缺的、且会改变选型的，问一轮（每个问题写 `❓ Q1｜标题`、问题、`➡️ 建议`，可以用 `ask_user` 收集选项）： - 使用地区：中国大陆、海外，还是都有 - 平台和规模：网页 / 手机 / 桌面；多少人用，会不会涨 - 数据：要不要登录、同步、多人协作；放本地还是云端 - 用户能亲手维护什么：按经历问（部署过网站？管过数据库？用过环境变量？），不问自评 - 预算和硬约束：持续成本、指定服务、网络、合规 措",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "nagi:prove-it",
+      "pack": "nagi",
+      "dir": "skills/prove-it",
+      "name": "prove-it",
+      "zh": "拿证据交差",
+      "group": "质量与收尾",
+      "desc": "交差前跑测试、真浏览器点流程并截图、量脚本文字位置，按固定格式交差；被纠正后把错误变成能拦住的检查，清理三种垃圾测试；用户说拿证据、别再犯、/prove-it 时用。",
+      "orig": "让 agent 拿证据交差，而不是只说一句「做好了」。三种时候用：agent 准备交差时；用户为同一件事第二次纠正 agent（又错了、说过多少遍、怎么让它别再犯）；要写测试、或者清理没用的测试时。prove it、stop repeating this mistake、clean up useless tests。",
+      "readme": "「做好了」不算数，跑过的测试结果和截图才算。 ## 交差之前 1. 跑项目的测试命令。现有测试确实测不到这次改动的行为，才补一个，写法见下面「写测试」。修 bug 不用每次都配一个回归测试。 2. 改动用户看得见（网页、界面）：在真浏览器里把改过的流程点一遍，控制台一报错就算失败，每一步截一张图存进项目。在 Aster 里：能跑页面/预览就打开预览或内置浏览器点一遍并截图；安卓工程没有真机时，至少跑编译和 CoreTest、重渲界面预览，并把「没在真机点过」写进下面「没验证到的」。页面上有用脚本画出来的文字（图表、SVG 标签、canvas 叠层）时，截图不算证据，照 `references/",
+      "default": false,
+      "files": [
+        "SKILL.md",
+        "references/measure-text.md"
+      ]
+    },
+    {
+      "id": "nagi:de-slop",
+      "pack": "nagi",
+      "dir": "skills/de-slop",
+      "name": "de-slop",
+      "zh": "界面去 AI 味",
+      "group": "质量与收尾",
+      "desc": "先读 DESIGN.md 并截图，按删除测试、渐变发光、图标、卡片、字号、圆角、文案、动画逐条去 AI 味；用户嫌界面有 AI 味、要求去 AI 味、/de-slop 时用。",
+      "orig": "给做好的界面去 AI 味：截图、对着清单一条条查、做减法，用户纠正过的写进 DESIGN.md。适用于嫌界面有 AI 味、一眼像 AI 做的、改完前端交差之前。",
+      "readme": "AI 味大多不是缺了什么，是多了什么。这一步只删和改，不加新东西。颜色、字体、圆角的具体取值从项目根目录的 `DESIGN.md` 里来；没有就照用户说的，不自己定。 ## 截图 先读 `DESIGN.md`（没有就问用户或建议建一份，别自己另定一套），有就以它为准。然后把页面截图，桌面和手机宽度各一张。在 Aster 里：用 preview 预览图、内置浏览器或用户给的真机截图来查；拿不到截图时明确说明，并至少逐条对照布局代码与主题变量检查。页面上有用脚本画出来的文字（图表、SVG 标签）时，截图看不出差几个像素的出界和重叠，照 `references/measure-text.md` 量一",
+      "default": false,
+      "files": [
+        "SKILL.md",
+        "references/measure-text.md"
+      ]
+    },
+    {
+      "id": "nagi:tidy",
+      "pack": "nagi",
+      "dir": "skills/tidy",
+      "name": "tidy",
+      "zh": "项目大扫除",
+      "group": "质量与收尾",
+      "desc": "只做减法：业务规则收成一处、清死代码与废料、装 20KB 提交前钩子、AGENTS.md 与工具瘦身；用户说整理项目、大扫除、/tidy 时用。",
+      "orig": "给项目做大扫除，减少 agent 每次要读的东西：同一条规矩收成一处、清掉死代码、废话注释和不用的 worktree、装上文件大小钩子、给 AGENTS.md 和工具瘦身。用在 agent 越用越笨、改东忘西、项目变大之后，或者用户说整理项目、大扫除、tidy、清理 worktree 时。",
+      "readme": "Agent 变笨，多半是它每次读到的东西太多、太旧、太乱。这一次只做减法：合并、删除、拦住，不加新功能。 每一步先把要改的列给用户看，用户点头再动手。项目有 git 时，删掉的东西 git 里都还在，确认没人引用就可以删；没有 git 的项目先确认、重要文件先用 `copy_path` 备份到 `.tidy-backup/` 再动。 ## 1. 同一条规矩只放一处 找出业务规则（算不算迟到、价格怎么算、谁能看什么）分别写在了哪几处。同一条规则出现在两处以上，就收到一个地方，其他地方改成调用它。代码长得像、管的却是不同的事，就各留各的。 做完的标准：每条业务规则只剩一个出处，测试照样通过。 ##",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "nagi:checkup",
+      "pack": "nagi",
+      "dir": "skills/checkup",
+      "name": "checkup",
+      "zh": "技能与团队体检",
+      "group": "质量与收尾",
+      "desc": "静态盘点 Aster 技能、知识库与团队成员：吃灰待确认、上下文开销、失效配置；只给编号清单，确认后可逆停用；用户说 checkup、体检、清理技能或团队、/checkup 时用。",
+      "orig": "体检并清理 agent harness 已安装的 skill、MCP、plugin 和 hook（统计近 30 天调用次数、常驻上下文开销与失效配置）：Codex、DSH 有现成脚本，Cursor、Antigravity 等其他 harness 现场找日志统计。用在定期清理吃灰扩展、怀疑上下文变臃肿，或用户说 checkup、体检、清理插件或 skill 时；Claude Code 直接用官方 /doctor。",
+      "readme": "## 0. 检查范围与限制 先认清这次查哪个对象：用户点名的（Aster 本机的技能 / 知识库 / 团队 / 工作区项目），没点名就查 Aster 本机。如果用户其实在问 Claude Code、Codex、DSH 等其他 harness，告诉用户本技能是 Aster 移植版，不假装跑过那些客户端的日志脚本；建议在对应客户端里用官方检查（Claude Code 用 `/doctor`）或原版 checkup。 Aster 没有命令行调用日志可查，**不要编造「近 30 天调用次数」或「最近使用时间」**。体检只做静态盘点 + 应用内真实状态：系统提示词里的已启用技能清单、`skill_use",
+      "default": false,
+      "files": [
+        "SKILL.md"
+      ]
+    }
+  ]
+}

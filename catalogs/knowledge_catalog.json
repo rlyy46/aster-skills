@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "emil-skills",
+      "title": "Apple 设计与动效",
+      "subtitle": "emilkowalski/skills",
+      "desc": "苹果的界面设计与流体动效原则、手势跟手、动画审查与性能优化，来自设计师 Emil Kowalski 的实战经验。",
+      "repo": "emilkowalski/skills",
+      "url": "https://github.com/emilkowalski/skills",
+      "asset": "packs/pack_emil.zip",
+      "docCount": 37,
+      "bytes": 413492,
+      "enabled": true
+    },
+    {
+      "id": "matt-skills",
+      "title": "应用设计与工程",
+      "subtitle": "mattpocock/skills",
+      "desc": "应用架构设计、领域建模、测试驱动开发、疑难排错、代码审查与需求拆解，来自工程师 Matt Pocock 的技能库。",
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "asset": "packs/pack_matt.zip",
+      "docCount": 113,
+      "bytes": 677499,
+      "enabled": true
+    },
+    {
+      "id": "nagi-skills",
+      "title": "团队协作 · 派活方法",
+      "subtitle": "nagi-studio/skills",
+      "desc": "从 nagi-studio/skills 高保真移植的 8 个技能：团队派活与建表、5 档分轮追问、技术选型、证据交差、去 AI 味、项目大扫除与体检；完整保留上游流程、清单与交付格式，并补上 Aster 内置工具、工作区和 /斜杠命令 的用法。",
+      "repo": "nagi-studio/skills",
+      "url": "https://github.com/nagi-studio/skills",
+      "asset": "packs/pack_nagi.zip",
+      "docCount": 11,
+      "bytes": 41044,
+      "enabled": true
+    }
+  ]
+}
