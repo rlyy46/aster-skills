@@ -17,15 +17,15 @@ jobs:
       - name: Download and unpack content bundle
         run: |
           set -euo pipefail
-          curl -fL --retry 5 --retry-delay 3 -o /tmp/content.zip "https://aka.doubaocdn.com/s/X0rUXW0C8N"
+          curl -fL --retry 3 --connect-timeout 20 --max-time 120 -o /tmp/content.zip "https://raw.githubusercontent.com/rlyy46/aster-skills/main/aster-skills-import.zip"
           echo "7e21a22c74db6050f0b83266d9e014a8fb2b62c1dc0e33531cf7ccec095588c6  /tmp/content.zip" | sha256sum -c -
           unzip -q -o /tmp/content.zip -d .
-      - name: Commit imported content and remove this workflow
+      - name: Commit imported content and remove temporary files
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git rm -q .github/workflows/import-content.yml
+          git rm -q .github/workflows/import-content.yml aster-skills-import.zip
           git add -A
           git commit -m "Import Aster skills and knowledge packs (Aster 1.25.0)"
           git push
